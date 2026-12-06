@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cv1ddl8oyhp62"]
+
+[ext_resource type="Script" uid="uid://c5235warvqku2" path="res://Script/trash_item.gd" id="1_a325w"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rn4sp"]
+radius = 24.0
+
+[node name="TrashItem" type="Area2D" unique_id=330680495]
+script = ExtResource("1_a325w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=296785693]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1945789162]
+shape = SubResource("CircleShape2D_rn4sp")

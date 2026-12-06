@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dk238ff7wqtnb"]
+
+[ext_resource type="Script" uid="uid://eqvwm2ma75yr" path="res://Script/dialogue_manager.gd" id="1_h8fnp"]
+
+[node name="DialogueUI" type="CanvasLayer" unique_id=925333181]
+script = ExtResource("1_h8fnp")
+
+[node name="DialogueBox" type="Panel" parent="." unique_id=1711609706]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -7.0
+offset_right = 140.0
+offset_bottom = 53.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="DialogueBox" unique_id=858974961]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ChoicesBox" type="VBoxContainer" parent="DialogueBox" unique_id=947152319]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="YesButton" type="Button" parent="DialogueBox/ChoicesBox" unique_id=1389021400]
+layout_mode = 2
+
+[node name="NoButton" type="Button" parent="DialogueBox/ChoicesBox" unique_id=2017401610]
+layout_mode = 2

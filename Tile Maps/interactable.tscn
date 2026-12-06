@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dfyebbb0nm63g"]
+
+[ext_resource type="Script" uid="uid://buutiyk5ldcxi" path="res://Script/interactable.gd" id="1_40eme"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rn4sp"]
+
+[node name="Interactable" type="Area2D" unique_id=480095264]
+collision_layer = 2
+priority = 1
+script = ExtResource("1_40eme")
+action_id = "\"inspect_grate\""
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1906842058]
+shape = SubResource("RectangleShape2D_rn4sp")

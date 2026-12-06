@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dofjupctd5b7p"]
+
+[ext_resource type="Script" uid="uid://b2mokl0a6jhlm" path="res://Script/crafting_ui.gd" id="1_sac6m"]
+
+[node name="CraftingUI" type="CanvasLayer" unique_id=867201470]
+script = ExtResource("1_sac6m")
+
+[node name="Background" type="Panel" parent="." unique_id=1581679204]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="InventoryTitle" type="Label" parent="Background" unique_id=732481639]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Eco-Station"
+
+[node name="MarginContainer" type="MarginContainer" parent="Background" unique_id=951603408]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Background/MarginContainer" unique_id=1949441804]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Background/MarginContainer/HBoxContainer" unique_id=1267991589]
+layout_mode = 2
+
+[node name="RecipeList" type="VBoxContainer" parent="Background/MarginContainer/HBoxContainer/ScrollContainer" unique_id=154999442]
+layout_mode = 2
+
+[node name="InfoPanel" type="Panel" parent="Background/MarginContainer/HBoxContainer" unique_id=225517640]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background/MarginContainer/HBoxContainer/InfoPanel" unique_id=932240572]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="LargeIcon" type="TextureRect" parent="Background/MarginContainer/HBoxContainer/InfoPanel/VBoxContainer" unique_id=52200929]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="Background/MarginContainer/HBoxContainer/InfoPanel/VBoxContainer" unique_id=1444224683]
+layout_mode = 2
+
+[node name="RequirementLabel" type="Label" parent="Background/MarginContainer/HBoxContainer/InfoPanel/VBoxContainer" unique_id=1550389526]
+layout_mode = 2
+
+[node name="DescLabel" type="Label" parent="Background/MarginContainer/HBoxContainer/InfoPanel/VBoxContainer" unique_id=1250355005]
+layout_mode = 2
+
+[node name="CraftButton" type="Button" parent="Background/MarginContainer/HBoxContainer/InfoPanel/VBoxContainer" unique_id=1987911694]
+layout_mode = 2

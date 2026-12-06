@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://b1epne3mwqfyy"]
+
+[ext_resource type="Texture2D" uid="uid://c4h1tbkldf845" path="res://Assets/dog_2.png" id="1_oiypq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rn4sp"]
+size = Vector2(26, 22.75)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pup2d"]
+atlas = ExtResource("1_oiypq")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q6idm"]
+atlas = ExtResource("1_oiypq")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_km2us"]
+atlas = ExtResource("1_oiypq")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ol0mt"]
+atlas = ExtResource("1_oiypq")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnlo0"]
+atlas = ExtResource("1_oiypq")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xnxwx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pup2d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q6idm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_km2us")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ol0mt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnlo0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="Dog02" type="StaticBody2D" unique_id=88135992]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1092890788]
+position = Vector2(0, -11.625)
+shape = SubResource("RectangleShape2D_rn4sp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1760936375]
+position = Vector2(0, -12)
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_xnxwx")
+autoplay = "default"
+frame_progress = 0.6652571

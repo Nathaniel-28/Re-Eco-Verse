@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://cuflougkutoll"]
+
+[ext_resource type="Script" uid="uid://db3vjhhojpxvx" path="res://Script/quiz_ui.gd" id="1_1dtm5"]
+
+[node name="QuizUI" type="Control" unique_id=1853451522]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1dtm5")
+
+[node name="Panel" type="Panel" parent="." unique_id=214247394]
+custom_minimum_size = Vector2(250, 150)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -218.0
+offset_top = -115.0
+offset_right = 57.0
+offset_bottom = 35.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TimerLabel" type="Label" parent="Panel" unique_id=554872879]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Timer: 30s"
+
+[node name="QuestionTimer" type="Timer" parent="Panel" unique_id=2106891518]
+
+[node name="ActionBox" type="HBoxContainer" parent="Panel" unique_id=2019910701]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ViewMoreButton" type="Button" parent="Panel/ActionBox" unique_id=45666850]
+layout_mode = 2
+text = "📖 View More"
+
+[node name="NextButton" type="Button" parent="Panel/ActionBox" unique_id=1828775549]
+layout_mode = 2
+text = "Next Question ➡"
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1184570532]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="QuestionText" type="Label" parent="Panel/MarginContainer" unique_id=798627760]
+custom_minimum_size = Vector2(250, 20)
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=223573886]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -132.0
+offset_top = -50.0
+offset_right = 132.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 2
+
+[node name="Answer1" type="Button" parent="Panel/GridContainer" unique_id=1714535514]
+custom_minimum_size = Vector2(200, 55)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+
+[node name="Answer2" type="Button" parent="Panel/GridContainer" unique_id=1834028560]
+custom_minimum_size = Vector2(200, 55)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+
+[node name="Answer3" type="Button" parent="Panel/GridContainer" unique_id=1238370786]
+custom_minimum_size = Vector2(200, 55)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+
+[node name="Answer4" type="Button" parent="Panel/GridContainer" unique_id=1247273271]
+custom_minimum_size = Vector2(200, 55)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+
+[node name="FactSidebar" type="Panel" parent="." unique_id=1341160712]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="FactText" type="Label" parent="FactSidebar" unique_id=614991830]
+custom_minimum_size = Vector2(20, 100)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+autowrap_mode = 3
+
+[node name="CloseFactButton" type="Button" parent="FactSidebar" unique_id=1976815562]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Close"
+
+[connection signal="pressed" from="Panel/GridContainer/Answer1" to="." method="_on_answer_1_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/Answer2" to="." method="_on_answer_2_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/Answer3" to="." method="_on_answer_3_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/Answer4" to="." method="_on_answer_4_pressed"]

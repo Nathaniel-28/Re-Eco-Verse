@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dvabjm52yh1vs"]
+
+[ext_resource type="Script" uid="uid://ckppawr1ealr4" path="res://Script/segregation_bin.gd" id="1_b6xji"]
+[ext_resource type="Texture2D" uid="uid://doy1lbk5w1f5g" path="res://Assets/Icons/trash_bin_21.png" id="2_b6xji"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1ba8o"]
+radius = 14.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j021b"]
+
+[node name="SegregationBin08" type="Area2D" unique_id=558664778]
+collision_layer = 2
+script = ExtResource("1_b6xji")
+bin_type = "mixed"
+max_capacity = 15
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=967127222]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_1ba8o")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1260699681]
+position = Vector2(0, -15)
+texture = ExtResource("2_b6xji")
+
+[node name="SolidBody" type="StaticBody2D" parent="." unique_id=1442122786]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody" unique_id=1926129343]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_j021b")

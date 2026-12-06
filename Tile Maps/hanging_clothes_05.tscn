@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bj5yy54kguxm2"]
+
+[ext_resource type="Texture2D" uid="uid://cdqsnd01orduu" path="res://Assets/hanging_clothes_5.png" id="1_q1xfa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rn4sp"]
+size = Vector2(58, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0u060"]
+atlas = ExtResource("1_q1xfa")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mb612"]
+atlas = ExtResource("1_q1xfa")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scvis"]
+atlas = ExtResource("1_q1xfa")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t1xua"]
+atlas = ExtResource("1_q1xfa")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdcpg"]
+atlas = ExtResource("1_q1xfa")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xnxwx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0u060")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mb612")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scvis")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t1xua")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vdcpg")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="HangingClothes05" type="StaticBody2D" unique_id=88135992]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1092890788]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_rn4sp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1760936375]
+position = Vector2(0, -31.000008)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_xnxwx")
+autoplay = "default"
+frame_progress = 0.022389987

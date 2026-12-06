@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cl3eue54nbljq"]
+
+[ext_resource type="Script" uid="uid://cgailk5lcapl0" path="res://Script/character_select.gd" id="1_bb8is"]
+
+[node name="CharacterSelect" type="Control" unique_id=2124407174]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_bb8is")

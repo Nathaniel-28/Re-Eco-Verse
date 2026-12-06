@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cpdrxqxdabcoe"]
+
+[ext_resource type="Script" uid="uid://ckppawr1ealr4" path="res://Script/segregation_bin.gd" id="1_mnc8h"]
+[ext_resource type="Texture2D" uid="uid://bbh3noqpmw4km" path="res://Assets/Icons/trash_bin_1.png" id="2_mnc8h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rn4sp"]
+size = Vector2(32, 17)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mo3q0"]
+size = Vector2(26, 11)
+
+[node name="SegregationBin02" type="Area2D" unique_id=558664778]
+collision_layer = 2
+script = ExtResource("1_mnc8h")
+bin_type = "recyclable"
+max_capacity = 50
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=967127222]
+position = Vector2(0, -3.5)
+shape = SubResource("RectangleShape2D_rn4sp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1260699681]
+position = Vector2(0, -22)
+texture = ExtResource("2_mnc8h")
+
+[node name="SolidBody" type="StaticBody2D" parent="." unique_id=2070697452]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody" unique_id=581336666]
+position = Vector2(0, -3.5)
+shape = SubResource("RectangleShape2D_mo3q0")

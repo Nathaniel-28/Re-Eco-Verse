@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://c5npjetvjav1p"]
+
+[ext_resource type="Script" uid="uid://ckexnlfbmtkhc" path="res://Script/lamp_post.gd" id="1_0nyvp"]
+[ext_resource type="Texture2D" uid="uid://cwkk0ixbym36c" path="res://Tile Maps/Sprites/Houses/lamp_pole.png" id="2_tvtbx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rn4sp"]
+size = Vector2(33, 24)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_aod70"]
+light_mode = 1
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_uwgog"]
+load_path = "res://.godot/imported/light_bulb.png-355517d595883dc0be4ecbad65b0c6d2.ctex"
+
+[sub_resource type="Gradient" id="Gradient_tvtbx"]
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rkhh6"]
+gradient = SubResource("Gradient_tvtbx")
+width = 220
+height = 200
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+metadata/_snap_enabled = true
+metadata/_snap_count = 2
+
+[node name="LampPost" type="StaticBody2D" unique_id=1781294514]
+script = ExtResource("1_0nyvp")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1676379186]
+position = Vector2(-200, -200)
+rect = Rect2(0, 0, 400, 400)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1696593664]
+position = Vector2(1.5, -9)
+shape = SubResource("RectangleShape2D_rn4sp")
+
+[node name="MainPole" type="Sprite2D" parent="." unique_id=1517415956]
+position = Vector2(0, -92)
+texture = ExtResource("2_tvtbx")
+
+[node name="GlowingBulb" type="Sprite2D" parent="." unique_id=238730448]
+material = SubResource("CanvasItemMaterial_aod70")
+position = Vector2(1, -106)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_uwgog")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1895406828]
+position = Vector2(0, 82)
+blend_mode = 2
+texture = SubResource("GradientTexture2D_rkhh6")
+
+[connection signal="screen_entered" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

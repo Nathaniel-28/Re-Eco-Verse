@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://i5g6h2ute3fd"]
+
+[ext_resource type="Script" uid="uid://4e4w6xt56cjj" path="res://Script/item_slot.gd" id="1_k57er"]
+
+[node name="ItemSlot" type="Panel" unique_id=582930786]
+custom_minimum_size = Vector2(40, 40)
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_k57er")
+
+[node name="ItemIcon" type="TextureRect" parent="." unique_id=443965857]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="QuantityLabel" type="Label" parent="." unique_id=806313720]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 6

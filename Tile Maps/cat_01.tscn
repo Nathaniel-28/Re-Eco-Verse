@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://t8jvebhrr070"]
+
+[ext_resource type="Texture2D" uid="uid://cf0wcrr3dgfbh" path="res://Assets/cat_1.png" id="2_63x5e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcutm"]
+atlas = ExtResource("2_63x5e")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8b85"]
+atlas = ExtResource("2_63x5e")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r53wc"]
+atlas = ExtResource("2_63x5e")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvf3l"]
+atlas = ExtResource("2_63x5e")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i5d6d"]
+atlas = ExtResource("2_63x5e")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xnxwx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcutm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8b85")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r53wc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvf3l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i5d6d")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="Cat01" type="Node2D" unique_id=2037757932]
+z_index = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1760936375]
+position = Vector2(0, -11)
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_xnxwx")
+autoplay = "default"
+frame_progress = 0.38360465

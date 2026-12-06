@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://cpuwhhk8sh3fr"]
+
+[ext_resource type="Script" uid="uid://bt2ekhutdubn1" path="res://Script/inventory_ui.gd" id="1_4hlgy"]
+
+[node name="InventoryUI" type="CanvasLayer" unique_id=1943783681]
+script = ExtResource("1_4hlgy")
+
+[node name="Background" type="Panel" parent="." unique_id=773494220]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -205.0
+offset_top = -115.0
+offset_right = 45.0
+offset_bottom = 35.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Background" unique_id=1853695445]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Background/MarginContainer" unique_id=725146370]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Background/MarginContainer/HBoxContainer" unique_id=1136610241]
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="Background/MarginContainer/HBoxContainer/ScrollContainer" unique_id=104266533]
+layout_mode = 2
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 5
+columns = 4
+
+[node name="InfoPanel" type="Panel" parent="Background/MarginContainer/HBoxContainer" unique_id=714108020]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background/MarginContainer/HBoxContainer/InfoPanel" unique_id=1553179402]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="NameLabel" type="Label" parent="Background/MarginContainer/HBoxContainer/InfoPanel/VBoxContainer" unique_id=693002308]
+layout_mode = 2
+
+[node name="DescLabel" type="Label" parent="Background/MarginContainer/HBoxContainer/InfoPanel/VBoxContainer" unique_id=715043367]
+layout_mode = 2

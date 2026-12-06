@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dxq4erb51msto"]
+
+[ext_resource type="Script" uid="uid://bnm4exprjxvc6" path="res://Script/house_light_cast.gd" id="1_wk1ni"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_rn4sp"]
+light_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_tvtbx"]
+interpolation_mode = 2
+colors = PackedColorArray(1, 1, 1, 0.78431374, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_spxa8"]
+gradient = SubResource("Gradient_tvtbx")
+width = 150
+height = 120
+fill_from = Vector2(0, 0.5)
+fill_to = Vector2(1, 0.5)
+metadata/_snap_enabled = true
+
+[node name="HouseLightCast" type="Node2D" unique_id=1493809277]
+script = ExtResource("1_wk1ni")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=909955334]
+position = Vector2(0, -84)
+rect = Rect2(0, 0, 200, 170)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1116542400]
+material = SubResource("CanvasItemMaterial_rn4sp")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1759244001]
+position = Vector2(75, 0)
+blend_mode = 2
+texture = SubResource("GradientTexture2D_spxa8")
+
+[connection signal="screen_entered" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
